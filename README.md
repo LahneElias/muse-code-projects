@@ -22,7 +22,9 @@ muse-code-projects/
 
 ## 项目索引
 
-暂无项目。第一个项目提交后，在这里登记项目名、用途和入口文件。
+| 项目 | 用途 | 入口 |
+|---|---|---|
+| `residential-proxy-port-helper` | Windows 本地代理端口小助手历史版本归档（v1–v5） | [`residential-proxy-port-helper/README.md`](residential-proxy-port-helper/README.md) |
 
 ## 提交规范
 
@@ -35,3 +37,7 @@ muse-code-projects/
 ## 运行方式
 
 本仓库本身不直接运行。进入具体项目文件夹，按该项目 `README.md` 中的说明安装依赖、运行和验证。
+
+## 许可证
+
+MIT，见 [`LICENSE`](LICENSE)。
