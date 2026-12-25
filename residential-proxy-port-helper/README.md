@@ -13,6 +13,7 @@ Windows 本地小助手：查询 Residential VPN 在本机监听的代理端口�
 | v3 | [`versions/v3/`](versions/v3/) | 增加 `close_system_proxy`，用于关闭系统代理 | 历史归档，不建议安装 |
 | v4 | [`versions/v4/`](versions/v4/) | 增加 `apply_pac_proxy`，应用 PAC 分流：国内直连、国外走代理 | 历史归档，不建议安装 |
 | v5 | [`versions/v5/`](versions/v5/) | 增加 Clash 7897 监听检测与 `foreign_port` 双代理跟随 | 历史归档，不建议安装 |
+| v5.1 | [`versions/v5.1/`](versions/v5.1/) | 静默安装（隐藏计划任务）、端口探测改用 GetExtendedTcpTable 提速、PAC 单一真源生成、关闭系统代理同时清 AutoConfigURL | 历史归档，不建议安装 |
 
 归档说明：v4、v5 原代码中写死的个人用户目录路径，在公开归档时已改为当前用户目录的通用写法，功能不变。
 
